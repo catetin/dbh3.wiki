@@ -1,1 +1,2 @@
-Welcome to the dbh3 wiki!
+Azure Databricks ハンズオン資料です。
+右側のタブより
