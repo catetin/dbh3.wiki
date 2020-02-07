@@ -1,1 +1,1 @@
-ddd
+Welcome to the dbh3 wiki!
